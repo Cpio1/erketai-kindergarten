@@ -38,9 +38,17 @@ export type Branch = {
    */
   twoGisUrl: string;
   twoGisEmbed: string;
-  /** Google Drive-тағы құжаттар папкасы (жария сілтеме). Бос болса — «жақында» күйі. */
+  /** Cloud Mail.ru-дағы филиал құжаттарының жария папкасы. Бос болса — «жақында» күйі. */
   documentsUrl: string;
+  /**
+   * Папкадағы жеке құжаттар (нақты атауы + тікелей сілтеме).
+   * Бос болса — тек «Құжаттарды қарау» батырмасы (папка) көрсетіледі.
+   * Тек осы филиалдың папкасындағы файлдарды қосыңыз.
+   */
+  documentFiles: BranchDocument[];
 };
+
+export type BranchDocument = { title: string; url: string };
 
 export const branches: Branch[] = [
   {
@@ -68,7 +76,8 @@ export const branches: Branch[] = [
     services: ["transport"],
     twoGisUrl: "",
     twoGisEmbed: "",
-    documentsUrl: "",
+    documentsUrl: "https://cloud.mail.ru/public/Eheu/sqJUGDAe5",
+    documentFiles: [],
   },
   {
     id: "auezov",
@@ -94,7 +103,8 @@ export const branches: Branch[] = [
     services: [],
     twoGisUrl: "",
     twoGisEmbed: "",
-    documentsUrl: "",
+    documentsUrl: "https://cloud.mail.ru/public/tczc/dEcrU11Nd",
+    documentFiles: [],
   },
 ];
 

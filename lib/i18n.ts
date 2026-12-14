@@ -110,6 +110,7 @@ export type Dict = {
     lead: string;
     folder: string;
     open: string;
+    view: string;
     pending: string;
     note: string;
   };
@@ -291,9 +292,10 @@ const kk: Dict = {
   documents: {
     eyebrow: "Құжаттар",
     title: "Құжаттар",
-    lead: "Филиалдардың ресми құжаттары Google Drive папкаларында орналастырылады.",
+    lead: "Әр филиалдың ресми құжаттары жеке Cloud Mail.ru папкасында орналастырылған.",
     folder: "Құжаттар папкасы",
-    open: "Google Drive-та ашу",
+    open: "Құжаттарды қарау",
+    view: "Қарау",
     pending: "Сілтеме жақында қосылады",
     note: "Қажетті құжат бойынша сұрақтарыңызды филиалға WhatsApp арқылы жазыңыз.",
   },
@@ -479,9 +481,10 @@ const ru: Dict = {
   documents: {
     eyebrow: "Документы",
     title: "Документы",
-    lead: "Официальные документы филиалов размещаются в папках Google Drive.",
+    lead: "Официальные документы каждого филиала размещены в отдельной папке Cloud Mail.ru.",
     folder: "Папка с документами",
-    open: "Открыть в Google Drive",
+    open: "Смотреть документы",
+    view: "Просмотреть",
     pending: "Ссылка скоро появится",
     note: "Вопросы по нужному документу задайте филиалу в WhatsApp.",
   },
